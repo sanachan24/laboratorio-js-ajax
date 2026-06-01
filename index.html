@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio JavaScript y AJAX</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Laboratorio Tecnologías JavaScript y AJAX</h1>
+
+    <section>
+        <h2>Ejercicios JavaScript</h2>
+
+        <button onclick="verificarPalindromo()">
+            Ejercicio 1 - Palíndromo
+        </button>
+
+        <button onclick="numeroMayor()">
+            Ejercicio 2 - Número Mayor
+        </button>
+
+        <button onclick="mostrarVocales()">
+            Ejercicio 3 - Mostrar Vocales
+        </button>
+
+        <button onclick="contarVocales()">
+            Ejercicio 4 - Contar Vocales
+        </button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Ejercicios AJAX</h2>
+
+        <label>URL:</label>
+        <input type="text" id="url" size="80">
+
+        <button onclick="mostrarContenido()">
+            Mostrar Contenidos
+        </button>
+
+        <h3>Estado de la petición</h3>
+        <div id="estados"></div>
+
+        <h3>Cabeceras HTTP</h3>
+        <pre id="cabeceras"></pre>
+
+        <h3>Código de Estado</h3>
+        <div id="codigo"></div>
+
+        <h3>Contenidos</h3>
+        <pre id="contenidos"></pre>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
